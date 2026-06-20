@@ -1,0 +1,6 @@
+{
+  "name": "Primeflix",
+  "description": "Premium landing page and subscription checkout for unlimited movies and shows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
